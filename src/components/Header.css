@@ -1,0 +1,63 @@
+/* Header.css */
+
+/* Navbar container */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #2f3640;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 15px 30px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  z-index: 1000;
+}
+
+/* Navbar links */
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  margin-right: 20px;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.navbar a:hover {
+  color: #00a8ff;
+}
+
+/* Logout button */
+.navbar button {
+  margin-left: auto; /* Push logout button to the right */
+  padding: 8px 18px;
+  border: none;
+  border-radius: 8px;
+  background-color: #e84118;
+  color: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s;
+}
+
+.navbar button:hover {
+  background-color: #c23616;
+}
+
+/* Responsive navbar */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px 20px;
+  }
+
+  .navbar a {
+    margin: 8px 0;
+  }
+
+  .navbar button {
+    margin: 10px 0 0 0;
+  }
+}
